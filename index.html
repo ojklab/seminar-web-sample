@@ -3,144 +3,278 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>タイトル</title>
+    <title>ポートフォリオひな形</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div id="container">
-      <nav id="nav_top">
-        <a href="#sec2">見出し2</a>
-        <a href="#sec3">見出し3</a>
-        <a href="#sec4">見出し4</a>
-        <a href="#sec5">見出し5</a>
-      </nav>
-      <header>
-        <h1>ページのタイトル</h1>
-        <p>説明とか</p>
-        <p>説明とか</p>
-        <nav id="nav_inHeader">
-          <a href="#sec2">見出し2</a>
-          <a href="#sec3">見出し3</a>
-          <a href="#sec4">見出し4</a>
-          <a href="#sec5">見出し5</a>
+    <!-- トップバー（サイト名＋ナビゲーション） -->
+    <div class="topbar">
+      <div class="inner topbar-inner">
+        <a href="#" class="site-logo">PORTFOLIO SAMPLE</a>
+        <nav id="nav_top">
+          <a href="#sec1">Pattern 1</a>
+          <a href="#sec2">Pattern 2</a>
+          <a href="#sec3">Pattern 3</a>
+          <a href="#sec4">Pattern 4</a>
+          <a href="#sec5">Pattern 5</a>
+          <a href="#sec6">Headings</a>
+          <a href="#sec7">Lists</a>
         </nav>
-      </header>
-      <main>
-        <!-- 見出し1 -->
-        <section id="sec1" class="type1">
-          <h1>見出し1</h1>
+      </div>
+    </div>
+
+    <!-- ヒーローエリア（ヘッダー） -->
+    <header class="hero">
+      <div class="inner hero-inner">
+        <p class="eyebrow">ONE-PAGE TEMPLATE</p>
+        <h1>ページのタイトル</h1>
+        <p class="lead">
+          ここにサイトの概要や自己紹介などを書きます。<br />
+          背景写真の上に文字を重ねた、シンプルな1ページレイアウト見本です。
+        </p>
+      </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main>
+      <!-- パターン1：1カラム（縦並び） -->
+      <section id="sec1" class="type1">
+        <div class="inner">
+          <div class="section-header">
+            <p class="section-label">PATTERN 01</p>
+            <h1>見出し1（基本の縦並び）</h1>
+          </div>
           <div class="sec-container">
-            <h2>小見出し1</h2>
-            <figure>
-              <img src="fig/img.png" />
+            <figure class="media-card">
+              <img src="fig/img.png" alt="宝石店の店員のイラスト" />
             </figure>
+            <h2>小見出し1</h2>
             <p>
               内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容
               内容 内容 内容 内容 内容 内容
             </p>
             <h2>小見出し2</h2>
-            <ul>
-              <li>内容</li>
-              <li>内容</li>
-              <li>内容</li>
-              <li>内容</li>
+            <ul class="clean-list">
+              <li>箇条書きの項目 1</li>
+              <li>箇条書きの項目 2</li>
+              <li>箇条書きの項目 3</li>
+              <li>箇条書きの項目 4</li>
             </ul>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- 見出し2 -->
-        <section id="sec2" class="type2">
-          <h1>見出し2</h1>
+      <!-- パターン2：画像と文章の横並び（交互レイアウト） -->
+      <section id="sec2" class="type2 alt-bg">
+        <div class="inner">
+          <div class="section-header">
+            <p class="section-label">PATTERN 02</p>
+            <h1>見出し2（画像と文章の横並び）</h1>
+          </div>
           <div class="sec-container">
-            <h2>小見出し1</h2>
             <div class="flex-container">
-              <figure>
-                <img src="fig/img.png" />
+              <figure class="media-card">
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
-              <p>
-                内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容
-                内容 内容 内容 内容 内容 内容
-              </p>
+              <div class="text-block">
+                <h2>小見出し1</h2>
+                <p>
+                  内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容
+                  内容 内容 内容 内容 内容 内容 内容
+                </p>
+              </div>
             </div>
-            <h2>小見出し2</h2>
+
             <div class="flex-container">
-              <figure>
-                <img src="fig/img.png" />
+              <figure class="media-card">
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
-              <p>
-                内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容
-                内容 内容 内容 内容 内容 内容
-              </p>
+              <div class="text-block">
+                <h2>小見出し2</h2>
+                <p>
+                  内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容 内容
+                  内容 内容 内容 内容 内容 内容 内容
+                </p>
+              </div>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- 見出し3 -->
-        <section id="sec3" class="type3">
-          <h1>見出し3</h1>
+      <!-- パターン3：カードの横並び -->
+      <section id="sec3" class="type3">
+        <div class="inner">
+          <div class="section-header">
+            <p class="section-label">PATTERN 03</p>
+            <h1>見出し3（カードの横並び）</h1>
+          </div>
           <div class="flex-container">
-            <div class="content">
-              <h2>小見出し1</h2>
+            <article class="card">
               <figure>
-                <img src="fig/img.png" />
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
-              <p>
-                50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。
-              </p>
-            </div>
-            <div class="content">
-              <h2>小見出し2</h2>
-              <figure>
-                <img src="fig/img.png" />
-              </figure>
-              <p>
-                500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。
-              </p>
-            </div>
-          </div>
-        </section>
+              <div class="card-body">
+                <h2>小見出し1</h2>
+                <p>
+                  50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。50万円です。
+                </p>
+              </div>
+            </article>
 
-        <!-- 見出し4 -->
-        <section id="sec4" class="type4">
-          <h1>見出し4</h1>
-          <div class="sec-container">
-            <div class="flex-container">
+            <article class="card">
               <figure>
-                <img src="fig/img.png" />
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
+              </figure>
+              <div class="card-body">
+                <h2>小見出し2</h2>
+                <p>
+                  500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。500万円です。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- パターン4：小さめ横並びタイルの2列並べ -->
+      <section id="sec4" class="type4 alt-bg">
+        <div class="inner">
+          <div class="section-header">
+            <p class="section-label">PATTERN 04</p>
+            <h1>見出し4（コンパクトな2列並べ）</h1>
+          </div>
+          <div class="sec-container">
+            <div class="tile">
+              <figure>
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
               <p>ご結婚ですか？ ご婚約ですか？</p>
             </div>
-            <div class="flex-container">
+            <div class="tile">
               <figure>
-                <img src="fig/img.png" />
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
               <p>え？ 結婚しないんですか？</p>
             </div>
-            <div class="flex-container">
+            <div class="tile">
               <figure>
-                <img src="fig/img.png" />
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
               <p>え？ 誕プレでもないんですか？</p>
             </div>
-            <div class="flex-container">
+            <div class="tile">
               <figure>
-                <img src="fig/img.png" />
+                <img src="fig/img.png" alt="宝石店の店員のイラスト" />
               </figure>
               <p>え？ ◯活ですか？</p>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <!-- 見出し5 -->
-        <section id="sec5" class="type5">
-          <h1>見出し5</h1>
-          <div class="sec-container">
-            <p>他になんか欲しいパターンある？</p>
+      <!-- パターン5：自由枠（まとめ・リンクなど） -->
+      <section id="sec5" class="type5">
+        <div class="inner">
+          <div class="callout-box">
+            <p class="section-label">PATTERN 05</p>
+            <h1>見出し5（自由枠）</h1>
+            <p>他になんか欲しいパターンある？<br />連絡先やSNSリンク、ひとことメッセージなどを置くのに向いています。</p>
+            <a href="#nav_top" class="btn">トップへ戻る</a>
           </div>
-        </section>
-      </main>
-      <footer>copyrightとか？ いる？</footer>
-    </div>
-    <script src="script.js"></script>
+        </div>
+      </section>
+
+      <!-- 見出し・小見出しのバリエーション -->
+      <section id="sec6" class="heading-samples alt-bg">
+        <div class="inner">
+          <div class="section-header">
+            <p class="section-label">HEADING SAMPLES</p>
+            <h1>見出しと小見出しのパターン</h1>
+          </div>
+
+          <div class="sample-list">
+            <div class="sample-box h-style-underline">
+              <h1>見出しA：文字幅の下線</h1>
+              <h2>小見出しA：左に細いアクセント線</h2>
+              <p>シンプルでどんなページにも合わせやすい定番の組み合わせです。</p>
+            </div>
+
+            <div class="sample-box h-style-center">
+              <h1>見出しB：中央揃え＋上下余白</h1>
+              <h2>小見出しB：控えめなグレーの中央見出し</h2>
+              <p>ページ全体の区切りや、すっきり見せたいセクションに向いています。</p>
+            </div>
+
+            <div class="sample-box h-style-softbox">
+              <h1>見出しC：淡い背景帯＋角丸</h1>
+              <h2>小見出しC：点線の下線つき</h2>
+              <p>セクションのまとまりをやさしく強調したいときに使えます。</p>
+            </div>
+
+            <div class="sample-box h-style-badge">
+              <p class="badge-label">CATEGORY</p>
+              <h1>見出しD：小さなラベル＋見出し</h1>
+              <h2>小見出しD：全体に細い下線</h2>
+              <p>英語のカテゴリー名を添えると、ポートフォリオらしい雰囲気が出ます。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 箇条書き（ul・ol）のバリエーション -->
+      <section id="sec7" class="list-samples">
+        <div class="inner">
+          <div class="section-header">
+            <p class="section-label">LIST SAMPLES</p>
+            <h1>箇条書き（ul と ol）のパターン</h1>
+          </div>
+
+          <div class="sample-list">
+            <div class="sample-box">
+              <h2>ul パターンA：下線区切り（黒丸なし）</h2>
+              <ul class="list-line">
+                <li>スキルや経歴などのシンプルな一覧に向いています</li>
+                <li>項目と項目のあいだに薄い線が入ります</li>
+                <li>最後の項目だけ下線を消しています</li>
+              </ul>
+            </div>
+
+            <div class="sample-box">
+              <h2>ul パターンB：やわらかいカード風リスト</h2>
+              <ul class="list-box">
+                <li>1項目ずつ淡い背景色のボックスに入ります</li>
+                <li>箇条書きの黒丸（disc）も内側にそろえて表示します</li>
+                <li>ポイントや特徴を強調したいときに便利です</li>
+              </ul>
+            </div>
+
+            <div class="sample-box">
+              <h2>ol パターンC：番号付きリスト（下線区切り）</h2>
+              <ol class="list-num">
+                <li>手順やランキングなど、順番に意味があるときに使います</li>
+                <li>標準の数字（decimal）と下線を組み合わせています</li>
+                <li>余白を少し広めに取って読みやすくしています</li>
+              </ol>
+            </div>
+
+            <div class="sample-box">
+              <h2>ol パターンD：番号付きステップ風リスト</h2>
+              <ol class="list-step">
+                <li>左にメインカラーの線を入れたステップ風デザインです</li>
+                <li>制作の流れやチュートリアルの手順に向いています</li>
+                <li>擬似要素を使わず、基本的なプロパティだけで作れます</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- フッター -->
+    <footer>
+      <div class="inner">
+        <p>&copy; 2026 あなたの名前</p>
+      </div>
+    </footer>
   </body>
 </html>
